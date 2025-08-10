@@ -1,0 +1,27 @@
+{
+  "name": "language-learning-app",
+  "version": "1.0.0",
+  "description": "Full-stack language learning application with React frontend and Node.js backend",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "seed": "cd backend && node scripts/seedAll.js"
+  },
+  "keywords": [
+    "language-learning",
+    "react",
+    "nodejs",
+    "mongodb",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
